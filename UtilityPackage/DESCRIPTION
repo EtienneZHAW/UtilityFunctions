@@ -1,0 +1,29 @@
+Package: UtilityPackage
+Title: Tools for Spatial Modelling and Analysis
+Version: 0.0.0.9000
+Authors@R: 
+    person("Etienne", "Dürig", , "duerieti@studnets.zhaw.ch", role = c("aut", "cre"))
+Description: A collection of helper functions to perform spatial k-means splitting, 
+    feature screening, hyperparameter tuning, and spatial cross-prediction for 
+    geospatial raster data.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    dplyr,
+    ggplot2,
+    generics,
+    parsnip,
+    purrr,
+    recipes,
+    rlang,
+    rsample,
+    stats,
+    terra,
+    tidymodels,
+    tune,
+    utils,
+    workflows,
+    yardstick
+
